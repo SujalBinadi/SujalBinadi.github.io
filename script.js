@@ -164,7 +164,7 @@ addEventListener('pointerdown', e => {
 
 // ---------- Hero parallax: orbs drift toward mouse ----------
 if (fine && !calm) {
-  const orbs = $$('.orb'), home = $('#home');
+  const orbs = $$('.orb'), home = $('#home'), photo = $('.hero-photo');
   home.addEventListener('mousemove', e => {
     const x = e.clientX / innerWidth - .5, y = e.clientY / innerHeight - .5;
     orbs.forEach((o, i) => {
@@ -193,3 +193,17 @@ if (!calm) {
     `<span style="display:inline-block;animation:rise .6s ${i * .05}s cubic-bezier(.22,1,.36,1) backwards">${c === ' ' ? '&nbsp;' : c}</span>`
   ).join('');
 }
+
+// Back to top button
+const topButton = document.createElement('button');
+topButton.id = 'top';
+topButton.type = 'button';
+topButton.textContent = '↑';
+topButton.setAttribute('aria-label', 'Back to top');
+topButton.onclick = () => window.scrollTo({ top: 0, behavior: 'smooth' });
+document.body.append(topButton);
+addEventListener('scroll', () => {
+  const show = scrollY > 600;
+  topButton.classList.toggle('show', show);
+  topButton.tabIndex = show ? 0 : -1;
+});
