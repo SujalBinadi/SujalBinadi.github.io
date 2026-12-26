@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sujal Binadi | Health Informatics</title>
+  <meta name="description" content="Portfolio of Sujal Binadi, Health Informatics undergraduate at Kathmandu University.">
+  <link rel="stylesheet" href="style.css">
+<base target="_blank">
+</head>
+<body>
+  <div id="progress"></div>
+  <div id="cursor" aria-hidden="true"></div>
+  <div id="cursor-dot" aria-hidden="true"></div>
+  <div id="sparkles" aria-hidden="true"></div>
+
+  <header>
+    <a href="#home" class="logo">Sujal Binadi</a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#research">Research</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+      <button id="theme" type="button">Dark mode</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home">
+      <canvas id="ecg" aria-hidden="true"></canvas>
+      <div class="orb orb-1" aria-hidden="true"></div>
+      <div class="orb orb-2" aria-hidden="true"></div>
+      <div class="orb orb-3" aria-hidden="true"></div>
+      <img src="profile.png" alt="Sujal Binadi" class="hero-photo">
+
+      <h1 class="hero-line">Sujal Binadi</h1>
+      <div class="typing">I work with <span id="type">health data</span></div>
+      <p>Health Informatics undergraduate connecting clinical practice with data and technology.</p>
+      <a class="button magnetic" href="#projects">View projects</a>
+      <a class="button secondary magnetic" href="cv.pdf" download>Download CV</a>
+      <p class="hint">Move your mouse or tap here to raise the pulse: <b id="bpm">72</b> bpm</p>
+    </section>
+
+    <section id="about">
+      <h2>About</h2>
+      <p>I build web applications with Django and turn health data into clear, usable reports. I work with Python, R and Excel for data cleaning and analysis, and I developed the backend of MedTracker as Project Lead. As a Health Informatics student at Kathmandu University and an NHPC-registered Health Assistant, I bring real clinical understanding to the data and software I work on.</p>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <dl>
+        <dt>Data</dt>
+        <dd>Excel, data cleaning, data manipulation, reporting</dd>
+        <dt>Programming</dt>
+        <dd>Python, R, Django, HTML, CSS, JavaScript, Dart</dd>
+        <dt>Databases</dt>
+        <dd>MySQL, MongoDB, SQLite</dd>
+        <dt>Tools and standards</dt>
+        <dd>Linux, Android Studio, QGIS, Cisco Packet Tracer, FHIR, JSON</dd>
+        <dt>Healthcare</dt>
+        <dd>Medical documentation, patient communication, health data management</dd>
+      </dl>
+    </section>
+
+    <section id="experience">
+      <h2>Experience</h2>
+      <article class="glass-card">
+        <h3>Internship Trainee, Seti Provincial Hospital</h3>
+        <p class="meta">Dhangadhi, 6 months</p>
+        <p>Assisted in patient care and performed basic clinical procedures.</p>
+      </article>
+      <article class="glass-card">
+        <h3>Health Assistant, Goladev Medical Hall</h3>
+        <p class="meta">Geta, 6 months</p>
+        <p>Supported patients and maintained health records.</p>
+      </article>
+      <article class="glass-card">
+        <h3>Community Health Volunteer, Joshipur PHC</h3>
+        <p class="meta">Kailali, 2 months</p>
+        <p>Conducted family health surveys and supported school health programs.</p>
+      </article>
+    </section>
+
+    <section id="research">
+      <h2>Research</h2>
+      <article class="glass-card">
+        <h3>mHealth and digital health in rural Nepal</h3>
+        <p class="meta">2026 to present</p>
+        <p>Reviewing the literature and contributing to study design.</p>
+      </article>
+      <article class="glass-card">
+        <h3>Knowledge, Attitudes and Practices Regarding Patient Data Privacy and Security Among Healthcare Professionals in Kathmandu Valley, Nepal: A Cross-Sectional Survey</h3>
+        <p class="meta">2026 to present</p>
+        <p>Designing the survey instrument and collecting responses from healthcare professionals across Kathmandu Valley.</p>
+      </article>
+      <article class="glass-card">
+        <h3>Community health field study</h3>
+        <p class="meta">Joshipur PHC, 2024</p>
+        <p>Collected, cleaned and analysed household health data.</p>
+      </article>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <article class="glass-card project-hero">
+        <h3>MedTracker</h3>
+        <p class="meta">Team project. My role: Project Lead and Backend Developer</p>
+        <p>A Django health-tracking platform with family profiles, medication scheduling, appointments, doctor–patient chat and an Android app.</p>
+        <a class="button magnetic project-link" href="https://medtracker.pythonanywhere.com" target="_blank" rel="noopener">Visit MedTracker</a>
+      </article>
+    </section>
+
+    <section id="education">
+      <h2>Education and certification</h2>
+      <article class="glass-card">
+        <h3>Bachelor in Health Informatics</h3>
+        <p class="meta">Kathmandu University, 2023 to present</p>
+      </article>
+      <article class="glass-card">
+        <h3>Diploma in General Medicine</h3>
+        <p class="meta">Bhageshwor Academy for Health Science, 2023</p>
+      </article>
+      <article class="glass-card">
+        <h3>Health Assistant License</h3>
+        <p class="meta">Nepal Health Professional Council, 2024</p>
+      </article>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p><a href="mailto:binadisujal7@gmail.com">binadisujal7@gmail.com</a></p>
+      <p><a href="https://github.com/SujalBinadi" target="_blank" rel="noopener">GitHub</a></p>
+      <p><a href="https://www.linkedin.com/in/sujal-binadi-14a894253" target="_blank" rel="noopener">LinkedIn</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Sujal Binadi</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
