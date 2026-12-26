@@ -15,6 +15,7 @@
 
   <header>
     <a href="#home" class="logo">Sujal Binadi</a>
+    <button id="menu" type="button" aria-label="Menu" aria-expanded="false">☰</button>
     <nav>
       <a href="#about">About</a>
       <a href="#skills">Skills</a>
@@ -23,6 +24,7 @@
       <a href="#projects">Projects</a>
       <a href="#education">Education</a>
       <a href="#contact">Contact</a>
+      <a href="#play">Play</a>
       <button id="theme" type="button">Dark mode</button>
     </nav>
   </header>
@@ -135,6 +137,23 @@
       </article>
     </section>
 
+    <section id="play">
+      <h2>Play a break</h2>
+      <div class="game">
+        <h3>Data Cleaner</h3>
+        <p>Tap the records that look wrong for an adult or child patient. 30 seconds.</p>
+        <div id="records"></div>
+        <p id="clean-info" aria-live="polite">Right +1, wrong -1</p>
+        <button class="button" type="button" id="clean-start">Start cleaning</button>
+      </div>
+      <div class="game">
+        <h3>Heartbeat Tap</h3>
+        <p id="beat-info" aria-live="polite">How long can you keep the rhythm?</p>
+        <div class="track"><span id="marker">❤️</span></div>
+        <button class="button secondary" type="button" id="beat">Start</button>
+      </div>
+    </section>
+
     <section id="contact">
       <h2>Contact</h2>
       <p><a href="mailto:binadisujal7@gmail.com">binadisujal7@gmail.com</a></p>
@@ -148,5 +167,6 @@
   </footer>
 
   <script src="script.js"></script>
+  <script src="games.js"></script>
 </body>
 </html>
